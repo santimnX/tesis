@@ -220,7 +220,6 @@ const styles = StyleSheet.create({
     borderRadius: 0,
     top: 0,
     bottom: height * 0.4,
-    backgroundColor: '#0D1528',
   },
   bgLayer3: {
     position: 'absolute',
